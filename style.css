@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.card {
+  margin: 10px 0 0 10px;
+  padding: 6px;
+  border: 1px solid rgb(238, 237, 237);
+  border-radius: 18px;
+  width: 260px;
+}
+
+.card .orangish-box {
+  padding: 12px;
+  background-color: #fef4e2;
+  border-radius: 14px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  height: 220px;
+}
+
+.card .orangish-box .top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card .orangish-box p {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card .orangish-box .thumbnail {
+  margin-top: 35px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.card img {
+  height: 25px;
+  width: 25px;
+  object-fit: cover;
+}
+
+.card .description {
+  padding: 0 8px 8px 8px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card .description .logo-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card .description p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.card .description button {
+  padding: 4px 12px;
+  margin-block: 10px;
+  background-color: black;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  height: fit-content;
+}
